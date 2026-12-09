@@ -6250,6 +6250,10 @@
         {
           "t": "2026-12-08T20:12:17",
           "radar": 455.0
+        },
+        {
+          "t": "2026-12-09T05:27:52",
+          "radar": 455.0
         }
       ],
       "confirmed": {
@@ -6784,6 +6788,10 @@
         },
         {
           "t": "2026-12-08T20:12:17",
+          "radar": 606.0
+        },
+        {
+          "t": "2026-12-09T05:27:52",
           "radar": 606.0
         }
       ],
@@ -7444,6 +7452,10 @@
         },
         {
           "t": "2026-12-08T20:12:17",
+          "radar": 486.0
+        },
+        {
+          "t": "2026-12-09T05:27:52",
           "radar": 486.0
         }
       ],
@@ -15690,6 +15702,10 @@
         {
           "t": "2026-12-08T20:12:17",
           "radar": 418.0
+        },
+        {
+          "t": "2026-12-09T05:27:52",
+          "radar": 418.0
         }
       ],
       "confirmed": {
@@ -16168,6 +16184,10 @@
         },
         {
           "t": "2026-12-08T20:12:17",
+          "radar": 451.0
+        },
+        {
+          "t": "2026-12-09T05:27:52",
           "radar": 451.0
         }
       ],
@@ -16820,6 +16840,10 @@
         {
           "t": "2026-12-08T20:12:17",
           "radar": 515.0
+        },
+        {
+          "t": "2026-12-09T05:27:52",
+          "radar": 518.0
         }
       ],
       "confirmed": {
@@ -17279,6 +17303,10 @@
         {
           "t": "2026-12-08T20:12:17",
           "radar": 499.0
+        },
+        {
+          "t": "2026-12-09T05:27:52",
+          "radar": 499.0
         }
       ],
       "confirmed": {
@@ -17427,8 +17455,8 @@
       "radar_low": null,
       "samples": [],
       "confirmed": {
-        "price": 348.0,
-        "checked": "2026-11-30T21:07:29",
+        "price": 317.0,
+        "checked": "2026-12-09T05:29:07",
         "out": {
           "segs": [
             {
@@ -17448,20 +17476,20 @@
           "segs": [
             {
               "f": "SFO",
-              "ft": "2027-01-17 15:25",
+              "ft": "2027-01-17 16:50",
               "t": "EWR",
-              "tt": "2027-01-17 23:58",
+              "tt": "2027-01-18 01:22",
               "al": "United",
-              "fn": "UA 2225"
+              "fn": "UA 1149"
             }
           ],
           "layovers": [],
           "stops": 0,
-          "duration": 333
+          "duration": 332
         },
         "link": "https://www.google.com/travel/flights?q=flights%20from%20New%20York%20to%20SFO%20on%202027-01-15%20returning%202027-01-17"
       },
-      "confirmed_low": 337.0
+      "confirmed_low": 317.0
     },
     "2027-01-22": {
       "friday": "2027-01-22",
@@ -17585,8 +17613,8 @@
         }
       ],
       "confirmed": {
-        "price": 348.0,
-        "checked": "2026-12-01T10:36:15",
+        "price": 317.0,
+        "checked": "2026-12-09T05:29:18",
         "out": {
           "segs": [
             {
@@ -17606,62 +17634,67 @@
           "segs": [
             {
               "f": "SFO",
-              "ft": "2027-01-31 14:50",
+              "ft": "2027-01-31 15:25",
               "t": "EWR",
-              "tt": "2027-01-31 23:22",
+              "tt": "2027-01-31 23:58",
               "al": "United",
-              "fn": "UA 1808"
+              "fn": "UA 2225"
+            }
+          ],
+          "layovers": [],
+          "stops": 0,
+          "duration": 333
+        },
+        "link": "https://www.google.com/travel/flights?q=flights%20from%20New%20York%20to%20SFO%20on%202027-01-29%20returning%202027-01-31"
+      },
+      "confirmed_low": 317.0
+    },
+    "2027-02-05": {
+      "friday": "2027-02-05",
+      "sunday": "2027-02-07",
+      "radar_low": 305.0,
+      "samples": [
+        {
+          "t": "2026-12-09T05:27:52",
+          "radar": 305.0
+        }
+      ],
+      "confirmed": {
+        "price": 317.0,
+        "checked": "2026-12-09T05:29:23",
+        "out": {
+          "segs": [
+            {
+              "f": "EWR",
+              "ft": "2027-02-05 20:15",
+              "t": "SFO",
+              "tt": "2027-02-05 23:59",
+              "al": "United",
+              "fn": "UA 1800"
+            }
+          ],
+          "layovers": [],
+          "stops": 0,
+          "duration": 404
+        },
+        "ret": {
+          "segs": [
+            {
+              "f": "SFO",
+              "ft": "2027-02-07 16:50",
+              "t": "EWR",
+              "tt": "2027-02-08 01:22",
+              "al": "United",
+              "fn": "UA 1149"
             }
           ],
           "layovers": [],
           "stops": 0,
           "duration": 332
         },
-        "link": "https://www.google.com/travel/flights?q=flights%20from%20New%20York%20to%20SFO%20on%202027-01-29%20returning%202027-01-31"
-      },
-      "confirmed_low": 347.0
-    },
-    "2027-02-05": {
-      "friday": "2027-02-05",
-      "sunday": "2027-02-07",
-      "radar_low": null,
-      "samples": [],
-      "confirmed": {
-        "price": 348.0,
-        "checked": "2026-12-01T10:36:18",
-        "out": {
-          "segs": [
-            {
-              "f": "JFK",
-              "ft": "2027-02-05 21:00",
-              "t": "SFO",
-              "tt": "2027-02-06 00:38",
-              "al": "American",
-              "fn": "AA 177"
-            }
-          ],
-          "layovers": [],
-          "stops": 0,
-          "duration": 398
-        },
-        "ret": {
-          "segs": [
-            {
-              "f": "SFO",
-              "ft": "2027-02-07 13:18",
-              "t": "JFK",
-              "tt": "2027-02-07 21:55",
-              "al": "American",
-              "fn": "AA 166"
-            }
-          ],
-          "layovers": [],
-          "stops": 0,
-          "duration": 337
-        },
         "link": "https://www.google.com/travel/flights?q=flights%20from%20New%20York%20to%20SFO%20on%202027-02-05%20returning%202027-02-07"
       },
-      "confirmed_low": 337.0
+      "confirmed_low": 317.0
     },
     "2027-02-12": {
       "friday": "2027-02-12",
@@ -18111,7 +18144,7 @@
     }
   },
   "_meta": {
-    "date": "2026-12-08",
-    "events": 5
+    "date": "2026-12-09",
+    "events": 3
   }
 }
