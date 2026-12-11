@@ -6809,6 +6809,10 @@
         {
           "t": "2026-12-10T09:20:20",
           "radar": 606.0
+        },
+        {
+          "t": "2026-12-11T03:12:43",
+          "radar": 610.0
         }
       ],
       "confirmed": {
@@ -7467,6 +7471,10 @@
         },
         {
           "t": "2026-12-10T09:20:20",
+          "radar": 514.0
+        },
+        {
+          "t": "2026-12-11T03:12:43",
           "radar": 514.0
         }
       ],
@@ -8130,7 +8138,7 @@
     "2027-01-15": {
       "friday": "2027-01-15",
       "sunday": "2027-01-17",
-      "radar_low": 363.0,
+      "radar_low": 261.0,
       "samples": [
         {
           "t": "2026-10-23T14:51:24",
@@ -8223,70 +8231,74 @@
         {
           "t": "2026-10-27T21:11:07",
           "radar": 363.0
+        },
+        {
+          "t": "2026-12-11T03:12:43",
+          "radar": 261.0
         }
       ],
       "confirmed": {
-        "price": 337.0,
-        "checked": "2026-12-06T16:58:11",
+        "price": 317.0,
+        "checked": "2026-12-11T03:13:39",
         "out": {
           "segs": [
             {
               "f": "SFO",
-              "ft": "2027-01-15 21:14",
-              "t": "IAD",
-              "tt": "2027-01-16 05:25",
-              "al": "United",
-              "fn": "UA 705"
+              "ft": "2027-01-15 23:45",
+              "t": "ORD",
+              "tt": "2027-01-16 06:05",
+              "al": "American",
+              "fn": "AA 2892"
             },
             {
-              "f": "IAD",
-              "ft": "2027-01-16 08:20",
-              "t": "LGA",
-              "tt": "2027-01-16 09:48",
-              "al": "United",
-              "fn": "UA 4032"
+              "f": "ORD",
+              "ft": "2027-01-16 06:40",
+              "t": "EWR",
+              "tt": "2027-01-16 09:49",
+              "al": "American",
+              "fn": "AA 1070"
             }
           ],
           "layovers": [
             {
-              "id": "IAD",
-              "dur": 175
+              "id": "ORD",
+              "dur": 35
             }
           ],
           "stops": 1,
-          "duration": 574
+          "duration": 424
         },
         "ret": {
           "segs": [
             {
-              "f": "LGA",
-              "ft": "2027-01-17 14:47",
-              "t": "IAD",
-              "tt": "2027-01-17 16:19",
-              "al": "United",
-              "fn": "UA 4054"
+              "f": "EWR",
+              "ft": "2027-01-17 14:29",
+              "t": "ORD",
+              "tt": "2027-01-17 16:13",
+              "al": "American",
+              "fn": "AA 947"
             },
             {
-              "f": "IAD",
-              "ft": "2027-01-17 17:38",
+              "f": "ORD",
+              "ft": "2027-01-17 16:59",
               "t": "SFO",
-              "tt": "2027-01-17 20:44",
-              "al": "United",
-              "fn": "UA 1757"
+              "tt": "2027-01-17 19:56",
+              "al": "American",
+              "fn": "AA 3120"
             }
           ],
           "layovers": [
             {
-              "id": "IAD",
-              "dur": 79
+              "id": "ORD",
+              "dur": 46
             }
           ],
           "stops": 1,
-          "duration": 537
+          "duration": 507
         },
         "link": "https://www.google.com/travel/flights?q=flights%20from%20SFO%20to%20New%20York%20on%202027-01-15%20returning%202027-01-17"
       },
-      "confirmed_low": 327.0
+      "confirmed_low": 317.0
     },
     "2027-01-22": {
       "friday": "2027-01-22",
@@ -8977,6 +8989,14 @@
     "2027-12-03": {
       "friday": "2027-12-03",
       "sunday": "2027-12-05",
+      "radar_low": null,
+      "samples": [],
+      "confirmed": null,
+      "confirmed_low": null
+    },
+    "2027-12-10": {
+      "friday": "2027-12-10",
+      "sunday": "2027-12-12",
       "radar_low": null,
       "samples": [],
       "confirmed": null,
@@ -16229,6 +16249,10 @@
         {
           "t": "2026-12-10T09:20:20",
           "radar": 451.0
+        },
+        {
+          "t": "2026-12-11T03:12:43",
+          "radar": 471.0
         }
       ],
       "confirmed": {
@@ -17717,6 +17741,10 @@
         {
           "t": "2026-12-10T09:20:20",
           "radar": 305.0
+        },
+        {
+          "t": "2026-12-11T03:12:43",
+          "radar": 305.0
         }
       ],
       "confirmed": {
@@ -17762,8 +17790,8 @@
       "radar_low": null,
       "samples": [],
       "confirmed": {
-        "price": 492.0,
-        "checked": "2026-12-04T07:43:08",
+        "price": 445.0,
+        "checked": "2026-12-11T03:13:45",
         "out": {
           "segs": [
             {
@@ -17783,16 +17811,16 @@
           "segs": [
             {
               "f": "SFO",
-              "ft": "2027-02-14 12:30",
+              "ft": "2027-02-14 12:45",
               "t": "JFK",
-              "tt": "2027-02-14 20:59",
-              "al": "American",
-              "fn": "AA 166"
+              "tt": "2027-02-14 21:15",
+              "al": "JetBlue",
+              "fn": "B6 1216"
             }
           ],
           "layovers": [],
           "stops": 0,
-          "duration": 329
+          "duration": 330
         },
         "link": "https://www.google.com/travel/flights?q=flights%20from%20New%20York%20to%20SFO%20on%202027-02-12%20returning%202027-02-14"
       },
@@ -17804,8 +17832,8 @@
       "radar_low": null,
       "samples": [],
       "confirmed": {
-        "price": 378.0,
-        "checked": "2026-12-04T16:49:56",
+        "price": 458.0,
+        "checked": "2026-12-11T03:13:51",
         "out": {
           "segs": [
             {
@@ -18201,10 +18229,18 @@
       "samples": [],
       "confirmed": null,
       "confirmed_low": null
+    },
+    "2027-12-10": {
+      "friday": "2027-12-10",
+      "sunday": "2027-12-12",
+      "radar_low": null,
+      "samples": [],
+      "confirmed": null,
+      "confirmed_low": null
     }
   },
   "_meta": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "events": 3
   }
 }
